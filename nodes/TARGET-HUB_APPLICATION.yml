@@ -1,0 +1,96 @@
+fileVersion: 1
+id: 17f28fbf-9834-4000-8a68-f367aeac6171
+name: HUB_APPLICATION
+operation:
+  config:
+    disable_hwm: true
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 6b213297-6901-4a9e-9a16-f2af991b2095
+          stepCounter: 17f28fbf-9834-4000-8a68-f367aeac6171
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: ORDERID
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: bd152302-bbd8-4192-9f8e-becede99876b
+                stepCounter: d6df67fc-6250-4e23-816e-b3684c5bfc67
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 32c6f23c-7655-43f4-a97c-956fbc9ad9e3
+          stepCounter: 17f28fbf-9834-4000-8a68-f367aeac6171
+        config: {}
+        dataType: TIMESTAMP
+        description: The Load Date Timestamp (LDTS) describes when this data first arrived in the Data Warehouse.
+        name: LDTS
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 1119d906-58e6-4437-8c30-b4e7aa3ed899
+                stepCounter: d6df67fc-6250-4e23-816e-b3684c5bfc67
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 8332921a-c395-4ea5-a5f0-a2aad22d9978
+          stepCounter: 17f28fbf-9834-4000-8a68-f367aeac6171
+        config: {}
+        dataType: STRING
+        description: The Record Source (RSRC) describes the source of this data.
+        name: RSRC
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 98844666-7b59-4eea-a64c-755fdf6ba1a1
+                stepCounter: d6df67fc-6250-4e23-816e-b3684c5bfc67
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: ce4ba76c-bc6a-4e94-9ab8-8a4a09f30ba6
+          stepCounter: 17f28fbf-9834-4000-8a68-f367aeac6171
+        config:
+          is_Hub_hk: true
+        dataType: STRING
+        description: ""
+        name: H_APPLICATION_KEY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 540b3bf1-866c-4295-84f1-d7d69f28c33b
+                stepCounter: d6df67fc-6250-4e23-816e-b3684c5bfc67
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          DVSTG_APPLICATION: d6df67fc-6250-4e23-816e-b3684c5bfc67
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: TARGET
+            nodeName: DVSTG_APPLICATION
+        join:
+          joinCondition: FROM {{ ref('TARGET', 'DVSTG_APPLICATION') }} "DVSTG_APPLICATION"
+        name: HUB_APPLICATION
+        noLinkRefs: []
+  name: HUB_APPLICATION
+  overrideSQL: false
+  schema: ""
+  sqlType: dv:::6
+  type: sql
+  version: 1
+type: Node

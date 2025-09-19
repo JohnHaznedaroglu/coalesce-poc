@@ -1,0 +1,166 @@
+fileVersion: 1
+id: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+name: STG_OMSDB_DSC_APPLICATION_ANDREA
+operation:
+  config:
+    insertStrategy: INSERT
+    postSQL: ""
+    preSQL: ""
+    testsEnabled: true
+    truncateBefore: true
+  database: ""
+  deployEnabled: true
+  description: ""
+  isMultisource: false
+  locationName: TARGET
+  materializationType: table
+  metadata:
+    appliedNodeTests: []
+    columns:
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: fb79fa17-fd41-45c1-8059-48d5fa05293e
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: NUMBER(38,0)
+        description: ""
+        name: ORDERID
+        nullable: false
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: db96fccf-422a-4227-acd6-dabc1c50b919
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 88d23708-9c25-42b7-95ad-e1ddef5eea65
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: NUMBER(9,5)
+        description: ""
+        name: DISCOUNTRATE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 58fd20d3-9349-43c8-bb90-7f583e91ea85
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: 46f7e1ac-44fb-44a0-a609-07a0fe1005a8
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: NUMBER(9,5)
+        description: ""
+        name: TRANSACTIONFEE
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: e10a9e53-1506-4b93-9a3c-340b9acd0e49
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: c26fa736-3888-40bc-b6a8-0a7ecac45629
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: VARCHAR(10)
+        description: ""
+        name: TYPEINDICATOR
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 94264fd7-c6e6-4e2f-9dbf-6b6d0d0c1f6b
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: d701451d-ed15-4f39-bbb7-c68b4d2d0042
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: CREATED_AT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 53edee5b-37aa-434b-8276-cbcbcfee2e0a
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: cfc2e72d-6099-4edc-a35a-b605b9e96522
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: CREATED_BY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 9c1c41fc-edc5-4080-b453-e7489bc47c6e
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: c33b63e8-fa42-4a97-ae12-d1a1b29c6aca
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: RUN_ID
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: b8db1754-1e29-4ae4-a9d8-bec2ae5697cb
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: e45f4460-183a-4e9d-b6af-06d1878b4bb9
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: TIMESTAMP_NTZ(9)
+        description: ""
+        name: UPDATED_AT
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: 62b7a4f6-1dc1-41de-91d7-cbbf91dc1827
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+      - appliedColumnTests: {}
+        columnReference:
+          columnCounter: dcb5331c-8364-4df7-9ee5-e5be4d778b08
+          stepCounter: 443fc09f-be46-4d25-a6fd-7073d2a3f323
+        config: {}
+        dataType: VARCHAR(16777216)
+        description: ""
+        name: UPDATED_BY
+        nullable: true
+        sourceColumnReferences:
+          - columnReferences:
+              - columnCounter: dfae3852-7c9f-4282-aa69-72c76802acd9
+                stepCounter: 270907ac-c0f2-4612-abff-26f19310404f
+            transform: ""
+    cteString: ""
+    enabledColumnTestIDs: []
+    sourceMapping:
+      - aliases:
+          OMSDB_DSC_APPLICATION: 270907ac-c0f2-4612-abff-26f19310404f
+        customSQL:
+          customSQL: ""
+        dependencies:
+          - locationName: SRC
+            nodeName: OMSDB_DSC_APPLICATION
+        join:
+          joinCondition: FROM {{ ref('SRC', 'OMSDB_DSC_APPLICATION') }} "OMSDB_DSC_APPLICATION"
+        name: STG_OMSDB_DSC_APPLICATION_ANDREA
+        noLinkRefs: []
+  name: STG_OMSDB_DSC_APPLICATION_ANDREA
+  overrideSQL: false
+  schema: ""
+  sqlType: Stage
+  type: sql
+  version: 1
+type: Node
